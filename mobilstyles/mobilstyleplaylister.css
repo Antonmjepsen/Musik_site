@@ -82,7 +82,7 @@
     transform: rotate(45deg) translate(-5px, -6px);
   }
 
-  /* Landing page heading - LEFT ALIGNED */
+  /* Landing page heading */
   .section_overskrift {
     margin-top: 120px !important;
     margin-bottom: 300px !important;
@@ -185,6 +185,7 @@
   transition: opacity 0.3s ease;
   pointer-events: none;
   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+  z-index: 1000;
 }
 
 .playlist-item {

@@ -73,6 +73,18 @@ nav ul {
 nav {
   flex: 1;
 }
+.nav-link.active {
+  background: linear-gradient(135deg, #6b46c1, #8b5cf6, #a855f7);
+  color: white !important;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.nav-link.active:hover {
+  background: linear-gradient(135deg, #8b5cf6, #a855f7, #c084fc);
+  color: white;
+}
 
 /************ Header & Navigation end *********************/
 

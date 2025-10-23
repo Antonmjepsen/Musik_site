@@ -99,21 +99,20 @@
     align-items: center;
   }
 
-  /* Target the actual divs containing your content */
   .section_1_paragraph > div:first-child {
-    order: 1 !important; /* First div (text) comes first */
+    order: 1 !important;
   }
 
   .section_1_paragraph > div:last-child {
-    order: 2 !important; /* Last div (image) comes second */
+    order: 2 !important;
   }
 
   .section_2_paragraph > div:first-child {
-    order: 2 !important; /* First div (image) comes second */
+    order: 2 !important;
   }
 
   .section_2_paragraph > div:last-child {
-    order: 1 !important; /* Last div (text) comes first */
+    order: 1 !important;
   }
 
   .section-text {
@@ -141,38 +140,49 @@
   /* Photo grid mobile */
   .fotogrid {
     display: grid;
-    grid-template-columns: 1fr; /* Single column */
-    grid-template-rows: repeat(5, 250px); /* 5 rows for 5 images */
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(5, 250px);
     gap: 30px;
     max-width: 100%;
-    margin-right: 40px;
-    justify-content: center;
+    margin-right: 40px 20px;
+    padding: 0;
   }
 
   .fotogrid img {
-    width: 100%;
-    height: 100%;
+    width: 150px;
+    height: 150px;
     border-radius: 15px;
     object-fit: cover;
   }
 
   /* Reset the bottom row container for mobile */
   .fotogrid-4-5 {
-    grid-column: 1; /* Single column */
-    grid-row: auto; /* Let it flow naturally */
-    display: block; /* Change from flex to block */
+    grid-column: 1;
+    grid-row: auto;
+    display: contents;
     gap: 0;
   }
 
+  .sense-item,
+  .mood-item {
+    min-height: 200px !important; /* Smaller height for mobile */
+  }
+
+  .sense-item img,
+  .mood-item img {
+    width: 150px !important;
+    height: 150px !important;
+  }
+
   .fotogrid-4-5 img {
-    width: 100%;
-    height: 250px; /* Match the grid row height */
+    width: 150px;
+    height: 150px;
     object-fit: cover;
     border-radius: 15px;
-    margin-bottom: 20px; /* Add space between the last two images */
+    margin-bottom: 20px;
   }
 
   .fotogrid-4-5 img:last-child {
-    margin-bottom: 0; /* Remove margin from last image */
+    margin-bottom: 0;
   }
 }

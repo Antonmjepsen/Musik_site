@@ -144,21 +144,20 @@
     max-width: 100%;
   }
 
-  /* Target the actual divs containing your content */
   .section_1_paragraph > div:first-child {
-    order: 1 !important; /* First div (text) comes first */
+    order: 1 !important;
   }
 
   .section_1_paragraph > div:last-child {
-    order: 2 !important; /* Last div (image) comes second */
+    order: 2 !important;
   }
 
   .section_2_paragraph > div:first-child {
-    order: 1 !important; /* First div (image) comes second */
+    order: 1 !important;
   }
 
   .section_2_paragraph > div:last-child {
-    order: 2 !important; /* Last div (text) comes first */
+    order: 2 !important;
   }
   .section-text {
     max-width: 100%;
